@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------------------
+# Dados brutos pesados do Inep (~258 MB). Baixe do portal do Inep — o README
+# explica onde. As planilhas de Brasil e de UFs/regiões ficam versionadas
+# porque são pequenas e já permitem rodar 13 das 16 figuras.
+# ---------------------------------------------------------------------------
+escolas/
+municipios/
+nota_informativa_ideb_2025.pdf
+
+# Cache local: planilhas já processadas (.rds) e malhas do IBGE (.json)
+cache/
+
+# Saídas regeneráveis ou grandes demais para o versionamento
+saidas/web/
+saidas/ideb_2025_municipios_publica_tidy.csv
+
+# Configuração local de ferramentas
+.claude/
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
