@@ -39,7 +39,7 @@ relatório ou post.
 
 <img src="saidas/03_corrida_anos_iniciais.gif" alt="Corrida de barras dos estados nos Anos Iniciais" width="100%">
 
-**A corrida dos estados**
+**A corrida dos estados**<br>
 Ceará, Alagoas e Piauí sobem o ranking edição após edição. O Paraná chega a 2025 na
 liderança das três etapas.
 
@@ -48,7 +48,7 @@ liderança das três etapas.
 
 <img src="saidas/05_mapa_anos_iniciais.gif" alt="Mapa animado do Ideb dos Anos Iniciais, 2005 a 2025" width="100%">
 
-**Vinte anos no mapa**
+**Vinte anos no mapa**<br>
 O mapa dos Anos Iniciais escurecendo entre 2005 e 2025. O Nordeste é a região que mais
 muda de cor no período.
 
@@ -59,7 +59,7 @@ muda de cor no período.
 
 <img src="saidas/10_bump_ranking_estados.gif" alt="Bump chart das posições dos estados no ranking" width="100%">
 
-**Quem subiu no ranking**
+**Quem subiu no ranking**<br>
 Quatro estados ganharam seis ou mais posições desde 2005 — todos no Nordeste.
 
 </td>
@@ -67,7 +67,7 @@ Quatro estados ganharam seis ou mais posições desde 2005 — todos no Nordeste
 
 <img src="saidas/15_distribuicao_escolas.gif" alt="Distribuição do Ideb das escolas públicas" width="100%">
 
-**Escola por escola**
+**Escola por escola**<br>
 A distribuição inteira de mais de 40 mil escolas públicas se desloca para a direita.
 Não é só a média que melhora.
 
